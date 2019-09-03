@@ -5,3 +5,5 @@ Links to stuff related to the project:
 [sitemap](https://www.gloomaps.com/kXcPQCMH7R)
 
 [first wireframes sketches](https://drive.google.com/file/d/11xGLaXXkwwSaXKLNHzrNSzsARUl_-Wi1/view?usp=sharing)
+
+[mockup/prototype](https://www.figma.com/file/bg28jmrCjJfK3PYxproNMs/mockup?node-id=0%3A1)
